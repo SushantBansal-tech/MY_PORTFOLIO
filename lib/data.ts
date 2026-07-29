@@ -1,7 +1,7 @@
-// ─────────────────────────────────────────────────────────────────────────
+// ────────────────────────────────────────────────────────────────
 // All site copy lives here. Replace placeholder contact links/files before
 // deploying — see the README for the full checklist.
-// ─────────────────────────────────────────────────────────────────────────
+// ────────────────────────────────────────────────────────────────
 
 export const siteConfig = {
   name: "Sushant Bansal",
@@ -9,11 +9,11 @@ export const siteConfig = {
   roleLine: "Building Autonomous AI Systems for Modern Businesses",
   tagline:
     "I build AI employees that automate business operations, reduce manual work, and help companies scale faster.",
-  email: "your.email@example.com", // TODO: replace with your real email
-  github: "https://github.com/your-username", // TODO
-  linkedin: "https://linkedin.com/in/your-username", // TODO
-  resumeUrl: "/resume.pdf", // TODO: drop your resume PDF into /public
-  calendlyUrl: "https://calendly.com/your-username", // TODO
+  email: "sushantbansal2004@gmail.com",
+  github: "https://github.com/SushantBansal-tech",
+  linkedin: "https://www.linkedin.com/in/sushant-bansal-a4719525a",
+  resumeUrl: "/resume.pdf",
+  calendlyUrl: "tel:+919045092887",
   location: "India",
 };
 
@@ -103,11 +103,11 @@ export const projects: Project[] = [
       "A clinical decision-support backend that gives ED clinicians a structured, model-assisted triage snapshot in seconds instead of minutes.",
     tags: ["Microservices", "Kafka", "RAG", "Clinical LLM", "Context Engine"],
     problem:
-      "Emergency department staff triage patients under extreme time pressure, manually piecing together vitals, history, and labs from disconnected systems — delays here directly affect patient prioritization.",
+      "Emergency department staff triage patients under extreme time pressure, manually piecing together vitals, history, and labs from disconnected systems — delays here directly affect patien[...]",
     solution:
-      "A Java 21 / Spring Boot microservices backend with a purpose-built Context Engine pipeline — ContextCollector → HybridRetriever (pgvector) → PromptAssembler → GuardrailsService — that feeds a clinical model stack combining ClinicalBERT for triage classification, XGBoost for acuity scoring, and a QLoRA fine-tuned Qwen2.5-7B model for clinical reasoning. Apache Kafka streams every decision for audit logging, deployed on AWS EKS.",
+      "A Java 21 / Spring Boot microservices backend with a purpose-built Context Engine pipeline — ContextCollector → HybridRetriever (pgvector) → PromptAssembler → GuardrailsService —[...]",
     impact:
-      "Cuts the manual work of assembling patient context, surfaces a structured, explainable triage signal to clinicians, and produces a Kafka-backed audit trail for every model-assisted decision — built for a regulated, safety-critical environment.",
+      "Cuts the manual work of assembling patient context, surfaces a structured, explainable triage signal to clinicians, and produces a Kafka-backed audit trail for every model-assisted decisio[...]",
     stack: [
       "Java 21",
       "Spring Boot",
@@ -131,11 +131,11 @@ export const projects: Project[] = [
       "Four coordinated AI agents that plan an entire trip — flights, stays, ground transport, and itinerary — from a single conversational request.",
     tags: ["Multi-Agent AI", "LangGraph", "Gemini", "Workflow Orchestration"],
     problem:
-      "Planning a trip means juggling flights, hotels, local transport, and logistics across a dozen disconnected tabs, with no single system reconciling budget, dates, and preferences together.",
+      "Planning a trip means juggling flights, hotels, local transport, and logistics across a dozen disconnected tabs, with no single system reconciling budget, dates, and preferences together.[...]",
     solution:
-      "A LangGraph multi-agent architecture — FlightAgent, DestinationAgent, HotelAgent, and CabAgent — coordinated by a TripOrchestrator graph. Gemini API drives reasoning, SerpAPI supplies live travel data, and a FastAPI backend serves a React frontend.",
+      "A LangGraph multi-agent architecture — FlightAgent, DestinationAgent, HotelAgent, and CabAgent — coordinated by a TripOrchestrator graph. Gemini API drives reasoning, SerpAPI supplies [...]",
     impact:
-      "Turns a multi-day manual planning task into one conversational request, with agents working in parallel and reconciling constraints automatically instead of a human cross-referencing five tools by hand.",
+      "Turns a multi-day manual planning task into one conversational request, with agents working in parallel and reconciling constraints automatically instead of a human cross-referencing five [...]",
     stack: ["Python", "LangGraph", "Gemini API", "SerpAPI", "FastAPI", "React"],
     github: "https://github.com/your-username/voyage-ai",
     featured: true,
@@ -149,9 +149,9 @@ export const projects: Project[] = [
     problem:
       "Smart TV picture settings — mode, brightness, contrast profile — are buried in menus most people never touch, even though the ideal profile changes by content type.",
     solution:
-      "Built during a Samsung R&D Institute India internship: an MCP-based agent for Tizen OS that takes natural-language requests, combines a Decision Tree Classifier with a Samsung SLM for on-device inference, and uses the Gemini API for the conversational layer — tuned to respond in under 300ms on constrained embedded hardware.",
+      "Built during a Samsung R&D Institute India internship: an MCP-based agent for Tizen OS that takes natural-language requests, combines a Decision Tree Classifier with a Samsung SLM for on-d[...]",
     impact:
-      "Real-time, natural-language display control shipped on production embedded hardware, not a prototype — proof that agentic AI can run inside latency and resource budgets most LLM demos ignore.",
+      "Real-time, natural-language display control shipped on production embedded hardware, not a prototype — proof that agentic AI can run inside latency and resource budgets most LLM demos ig[...]",
     stack: ["C#", "MCP", "Gemini API", "Samsung SLM", "Decision Tree", "Tizen OS"],
     featured: true,
   },
@@ -252,125 +252,5 @@ export const solutions: Solution[] = [
       "A conversational agent — same reasoning layer used in the Tizen assistant — that handles booking, rescheduling, and FAQs over voice or chat, 24/7.",
     roi: "Fewer missed bookings, round-the-clock coverage.",
     industries: ["Healthcare Clinics", "Salons & Services", "Real Estate"],
-  },
-];
-
-export const process = [
-  {
-    title: "Discovery",
-    description: "Understand the workflow as it actually runs today, not as the org chart says it runs.",
-  },
-  {
-    title: "Business Analysis",
-    description: "Find where manual effort, latency, or error cost the most — that's where automation pays back fastest.",
-  },
-  {
-    title: "Workflow Mapping",
-    description: "Translate the real process into a graph of decisions, data sources, and handoffs an agent can own.",
-  },
-  {
-    title: "Architecture",
-    description: "Design the system: agent boundaries, retrieval strategy, guardrails, and where a human stays in the loop.",
-  },
-  {
-    title: "Prototype",
-    description: "Ship a working version against real data fast, before investing in production infrastructure.",
-  },
-  {
-    title: "Development",
-    description: "Build production-grade services — typed, tested, containerized — not a notebook held together with hope.",
-  },
-  {
-    title: "Deployment",
-    description: "Ship to real infrastructure with CI/CD, observability, and rollback paths from day one.",
-  },
-  {
-    title: "Monitoring & Optimization",
-    description: "Watch how the system behaves on real traffic, then tighten retrieval, prompts, and latency from evidence.",
-  },
-];
-
-export type TimelineItem = {
-  period: string;
-  title: string;
-  org: string;
-  description: string;
-};
-
-export const timeline: TimelineItem[] = [
-  {
-    period: "2022 — 2026",
-    title: "B.Tech, Information Technology",
-    org: "NIT Jalandhar",
-    description:
-      "Graduated 2026. Served as a placement representative, coordinating recruitment access for the IT branch.",
-  },
-  {
-    period: "Internship",
-    title: "Software Engineering Intern",
-    org: "Samsung R&D Institute India",
-    description:
-      "Built an MCP-based AI agent for Tizen Smart TVs combining a Decision Tree Classifier, a Samsung SLM, and the Gemini API — tuned for sub-300ms response latency.",
-  },
-  {
-    period: "Internship",
-    title: "Software Development Intern",
-    org: "Smart IT Frame",
-    description: "Worked on CI/CD pipelines and containerization for internal services.",
-  },
-  {
-    period: "Open Source — 2026",
-    title: "Google Summer of Code Contributor",
-    org: "google-gemini/gemini-cli",
-    description:
-      "Investigated and fixed a bracketed-paste auto-submission bug (Issue #22911) in Google's official Gemini CLI.",
-  },
-  {
-    period: "Research",
-    title: "Published Research — MuseBot",
-    org: "Independent Research",
-    description: "A multilingual AI chatbot designed for Indian museums.",
-  },
-];
-
-export const metrics = [
-  { value: "750+", label: "LeetCode Problems Solved" },
-  { value: "1700+", label: "LeetCode Contest Rating" },
-  { value: "4+", label: "Production-Grade AI Systems Shipped" },
-  { value: "<300ms", label: "Inference Latency in Production (Samsung Tizen Agent)" },
-  { value: "GSoC '26", label: "Open Source Contributor — gemini-cli" },
-  { value: "1", label: "Published Research Paper — MuseBot" },
-];
-
-export const blogPosts = [
-  {
-    title: "Building Multi-Agent Systems with LangGraph",
-    excerpt: "What changes when you move from a single agent to a coordinated graph of specialists.",
-    status: "Coming soon",
-  },
-  {
-    title: "MCP, Explained for Engineers Who Skipped the Hype",
-    excerpt: "What the Model Context Protocol actually solves, and where it doesn't help.",
-    status: "Coming soon",
-  },
-  {
-    title: "RAG Pipelines That Survive Production",
-    excerpt: "Hybrid retrieval, guardrails, and the failure modes nobody puts in the demo.",
-    status: "Coming soon",
-  },
-  {
-    title: "Fine-Tuning Qwen2.5 with QLoRA: Lessons from the Trenches",
-    excerpt: "trl version mismatches, max_grad_norm quirks, and other things the docs don't warn you about.",
-    status: "Coming soon",
-  },
-  {
-    title: "Prompt Engineering for Regulated Domains",
-    excerpt: "Why clinical and compliance contexts need different guardrails than a consumer chatbot.",
-    status: "Coming soon",
-  },
-  {
-    title: "What It Actually Takes to Ship AI Into a Business Workflow",
-    excerpt: "The unglamorous infrastructure work between a working demo and something a company can run on.",
-    status: "Coming soon",
   },
 ];
